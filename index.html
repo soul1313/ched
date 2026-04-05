@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CHED — ресторан и кофейня в Махачкале, ул. Буйнакского, 8: итальянская и японская кухня, завтраки, десерты, бронь и доставка." />
+  <title>CHED — ресторан · Махачкала</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Italiana&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-ocean theme-divine">
+  <div class="divine-mandala" aria-hidden="true"></div>
+  <div class="divine-veil" aria-hidden="true"></div>
+  <div class="caspian-world" aria-hidden="true">
+    <div class="caspian-world__photo"></div>
+    <div class="caspian-world__tint"></div>
+    <div class="caspian-world__shimmer"></div>
+  </div>
+  <div class="grain grain--sea" aria-hidden="true"></div>
+  <div class="aurora aurora--sea aurora--deep" aria-hidden="true"></div>
+  <div class="ocean-stack" aria-hidden="true">
+    <div class="ocean-stack__bloom"></div>
+    <div class="ocean-stack__mesh"></div>
+    <div class="ocean-stack__sparkles"></div>
+    <div class="ocean-stack__kelp-light"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">CHED</span>
+        <span class="logo__sub">у Каспия · Махачкала</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about">О нас</a>
+        <a href="#story">История</a>
+        <a href="menu.html">Полное меню</a>
+        <a href="#experience">Атмосфера</a>
+        <a href="#locations">Контакты</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contact" class="nav__cta">Забронировать</a>
+      </nav>
+      <button type="button" class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1920&q=85"
+          aria-hidden="true"
+        >
+          <!-- Волны: ассоциация с Каспием · Wikimedia Commons CC BY 3.0 -->
+          <source src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Ocean_waves_at_L%C3%A6kjavik_beach%2C_Iceland.webm" type="video/webm" />
+        </video>
+        <div class="hero__caspian-tint" aria-hidden="true"></div>
+        <div class="hero__sun-path" aria-hidden="true"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__caustics" aria-hidden="true"></div>
+        <div class="hero__deep-rays" aria-hidden="true"></div>
+        <div class="hero__biolume" aria-hidden="true"></div>
+        <div class="hero__shimmer" aria-hidden="true"></div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <div class="hero__celestial" aria-hidden="true">
+          <div class="hero__pillar-light"></div>
+          <div class="hero__corona"></div>
+          <div class="hero__iris-sheen"></div>
+          <div class="hero__ethereal-orb hero__ethereal-orb--1"></div>
+          <div class="hero__ethereal-orb hero__ethereal-orb--2"></div>
+          <div class="hero__ethereal-orb hero__ethereal-orb--3"></div>
+        </div>
+        <div class="hero__waves-stack" aria-hidden="true">
+          <div class="hero__wave hero__wave--1"></div>
+          <div class="hero__wave hero__wave--2"></div>
+          <div class="hero__wave hero__wave--3"></div>
+        </div>
+        <div class="hero__particles" id="heroParticles" aria-hidden="true"></div>
+      </div>
+      <div class="hero__content" id="heroContent">
+        <div class="hero__halo" aria-hidden="true"></div>
+        <p class="hero__eyebrow reveal-text">Ресторан · кофейня · кондитерская · Махачкала</p>
+        <h1 class="hero__title">
+          <span class="reveal-text reveal-text--delay-1">Где встречаются</span>
+          <span class="hero__title-line reveal-text reveal-text--delay-2"><em>вкус</em> Каспия и <em>ритм</em> города</span>
+        </h1>
+        <p class="hero__lead reveal-text reveal-text--delay-3">
+          Уютное место на <strong>ул. Буйнакского, 8</strong>: итальянская паста и пицца, японские роллы и сашими, кавказские и европейские блюда, завтраки, домашняя выпечка и кофе у моря — без суеты.
+        </p>
+        <div class="hero__actions reveal-text reveal-text--delay-4">
+          <a href="menu.html" class="btn btn--primary btn--glow">Смотреть всё меню</a>
+          <a href="#locations" class="btn btn--ghost">Как добраться</a>
+          <a href="tel:+79882931213" class="btn btn--ghost">Позвонить</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats strip reveal">
+      <div class="container stats__grid">
+        <div class="stat stat--float">
+          <span class="stat__value" data-count="4.4">4.4+</span>
+          <span class="stat__label">средняя оценка в Google · сотни отзывов</span>
+        </div>
+        <div class="stat stat--float">
+          <span class="stat__value">4.7</span>
+          <span class="stat__label">оценка на Яндекс.Картах (по агрегаторам)</span>
+        </div>
+        <div class="stat stat--float">
+          <span class="stat__value">08:00–01:00</span>
+          <span class="stat__label">режим в справочниках · уточняйте в праздники</span>
+        </div>
+        <div class="stat stat--float">
+          <span class="stat__value">1</span>
+          <span class="stat__label">адрес в Махачкале · ул. Буйнакского, 8</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about__grid">
+        <div class="about__visual reveal reveal--left">
+          <div class="about__photo about__photo--1">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Интерьер ресторана" loading="lazy" />
+          </div>
+          <div class="about__photo about__photo--2">
+            <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=600&q=80" alt="Суши и роллы" loading="lazy" />
+          </div>
+          <div class="about__badge glass-panel">
+            <span class="about__badge-num">15+</span>
+            <span class="about__badge-text">лет коллективного опыта команды (ориентир)</span>
+          </div>
+        </div>
+        <div class="about__text reveal reveal--right">
+          <h2 class="section__title">CHED — не только кофейня</h2>
+          <p class="section__lead">
+            Это место в Махачкале, где на одной волне живут <strong>итальянская кухня</strong> (паста, ризотто, пицца из печи), <strong>японская линия</strong> (роллы, сашими, темпура), <strong>европейские и кавказские</strong> блюда — от харчо и хачапури до стейков и бургеров.
+          </p>
+          <p>
+            В описаниях заведения гости отмечают <strong>современный интерьер</strong>, спокойный свет, аккуратную сервировку и внимание к деталям: от посуды до подачи десерта. CHED подходит для <strong>деловых завтраков</strong>, семейных ужинов, свиданий и больших компаний — залы и терраса позволяют подобрать формат.
+          </p>
+          <p>
+            Кондитерская часть славится <strong>штруделем, блинами, вафлями</strong> и сезонными тортами; бар предлагает <strong>американо, раф, марокканский чай</strong> и домашние лимонады — те самые напитки, которые часто хвалят в отзывах.
+          </p>
+          <ul class="chips">
+            <li>Завтраки и бранчи</li>
+            <li>Летняя терраса</li>
+            <li>Доставка и навынос</li>
+            <li>Wi‑Fi</li>
+            <li>Бронь столов</li>
+            <li>Детские порции</li>
+            <li>Вегетарианские опции</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section story-caspian reveal">
+      <div class="story-caspian__media" aria-hidden="true">
+        <img
+          class="story-caspian__img"
+          src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=2400&q=85"
+          alt=""
+          width="2400"
+          height="1350"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="story-caspian__gradient"></div>
+        <div class="story-caspian__horizon-glow"></div>
+      </div>
+      <div class="container story-caspian__layout">
+        <div class="story-caspian__panel glass-panel reveal">
+          <p class="story-caspian__kicker">Махачкала · Каспий</p>
+          <h2 class="section__title story-caspian__title">История основания</h2>
+          <div class="story-caspian__body">
+            <p class="story-caspian__lead">
+              CHED задумывался как место, где <strong>город встречается с горизонтом</strong> — там, где Каспий напоминает: и восток, и европейская кухня, и тихая японская линия могут уживаться за одним столом.
+            </p>
+            <p>
+              Идея ресторана выросла из простого наблюдения: у воды люди <strong>говорят тише, едят внимательнее, остаются дольше</strong>. Команда хотела перенести это ощущение в сердце Махачкалы — на <strong>ул. Буйнакского, 8</strong> — и собрать карту, в которой есть и паста с печи, и роллы, и кавказские акценты, и кондитерская, и кофе с первых часов дня.
+            </p>
+            <p>
+              Название и визуальный код CHED — про <strong>лёгкость и собранность</strong>: без пафоса, с уважением к гостю и к продукту. С годами заведение стало точкой, где отмечают завтраки и вечера, где приходят семьёй и с коллегами — и где, по отзывам, особенно ценят <strong>атмосферу и сервис</strong>.
+            </p>
+            <ul class="story-caspian__pillars">
+              <li><span>01</span> Гостеприимство берегов Каспия</li>
+              <li><span>02</span> Честная еда без жанровых заборов</li>
+              <li><span>03</span> Свет, тишина, внимание к деталям</li>
+            </ul>
+          </div>
+          <p class="story-caspian__footnote">
+            Текст носит обзорный характер: точные даты открытия, имена основателей и вехи бренда уточняйте непосредственно в ресторане CHED. Фото фона — иллюстративный пейзаж моря в духе каспийского горизонта.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Почему гости возвращаются</h2>
+          <p class="section__lead">Коротко о том, за что гости ценят CHED — по открытым описаниям и отзывам.</p>
+        </header>
+        <div class="features__grid">
+          <article class="feature-card reveal glass-panel">
+            <div class="feature-card__icon" aria-hidden="true">◇</div>
+            <h3>Кухня без «границ»</h3>
+            <p>За один вечер можно совместить удон, пиццу и тирамису — удобно для компаний с разными вкусами.</p>
+          </article>
+          <article class="feature-card reveal glass-panel">
+            <div class="feature-card__icon" aria-hidden="true">◎</div>
+            <h3>Завтраки</h3>
+            <p>Многие отзывы отдельно выделяют завтраки: порции, подача и кофе к блюду.</p>
+          </article>
+          <article class="feature-card reveal glass-panel">
+            <div class="feature-card__icon" aria-hidden="true">✦</div>
+            <h3>Тишина и свет</h3>
+            <p>Интерьер в спокойных тонах — фон для разговора, а не конкурент еде.</p>
+          </article>
+          <article class="feature-card reveal glass-panel">
+            <div class="feature-card__icon" aria-hidden="true">◈</div>
+            <h3>Сервис</h3>
+            <p>Персонал называют вежливым; в часы пик лучше бронировать стол — так спокойнее и вам, и кухне.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Акценты карты</h2>
+          <p class="section__lead">Средний чек в городе по разным справочникам указывают от ~600 ₽ до более высокого чека в выходные — зависит от заказа и напитков. Полный список блюд и цен — на отдельной странице меню.</p>
+        </header>
+        <div class="menu-cards">
+          <article class="menu-card reveal">
+            <div class="menu-card__img">
+              <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Паста" loading="lazy" />
+            </div>
+            <h3>Италия</h3>
+            <p>Паста, ризотто, пицца из печи, лазанья — привычные блюда с акцентом на соусы и сыр.</p>
+            <a href="menu.html#pasta" class="menu-card__link">К разделу →</a>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card__img">
+              <img src="https://images.unsplash.com/photo-1611143669185-af23c891981d?w=600&q=80" alt="Роллы" loading="lazy" />
+            </div>
+            <h3>Япония</h3>
+            <p>Роллы, сашими, сеты — удобно заказать на стол или с доставкой, если доступна в вашем районе.</p>
+            <a href="menu.html#yaponiya" class="menu-card__link">К разделу →</a>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-card__img">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Десерты и напитки" loading="lazy" />
+            </div>
+            <h3>Кофе и сладкое</h3>
+            <p>Американо, марокканский чай, лимонады; штрудель, блины, торты — завершение любого визита.</p>
+            <a href="menu.html#napitki" class="menu-card__link">К разделу →</a>
+          </article>
+        </div>
+        <div class="menu-cta-row reveal">
+          <a href="menu.html" class="btn btn--primary btn--glow">Открыть полное меню PDF-стиля на сайте</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="experience__bg" aria-hidden="true"></div>
+      <div class="container experience__grid">
+        <div class="reveal reveal--left">
+          <h2 class="section__title">Атмосфера и форматы</h2>
+          <p class="section__lead">CHED — это и кофейня с быстрым кофе навынос, и ресторан с полноценным сервисом за столом.</p>
+          <ul class="timeline">
+            <li><strong>Утро.</strong> Завтраки, капучино, выпечка с витрины — можно зайти перед работой или после пробежки.</li>
+            <li><strong>День.</strong> Бизнес-ланчи (наличие уточняйте), салаты, супы, wok и лёгкие роллы.</li>
+            <li><strong>Вечер.</strong> Пицца, горячее с гриля, вино или чай — неспешный ужин с видом на городскую улицу или с террасы.</li>
+            <li><strong>Праздники.</strong> Большие столы — только по предварительной договорённости; звоните заранее.</li>
+          </ul>
+        </div>
+        <div class="experience__gallery reveal reveal--right">
+          <figure class="exp-img exp-img--tall">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Зал ресторана" loading="lazy" />
+          </figure>
+          <figure class="exp-img exp-img--short">
+            <img src="https://images.unsplash.com/photo-1498654896293-e81502579493?w=600&q=80" alt="Кофе и сервировка" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section banner reveal">
+      <div class="container banner__inner glass-panel">
+        <div class="banner__text">
+          <h2>Забронируйте стол или уточните доставку</h2>
+          <p>Администратор подскажет свободные окна, зону доставки и способы оплаты — наличные и карты, по данным справочников.</p>
+        </div>
+        <div class="banner__actions">
+          <a href="tel:+79882931213" class="btn btn--light">+7 (988) 293-12-13</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="locations" class="section locations">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Как нас найти</h2>
+          <p class="section__lead">Ресторан CHED в Махачкале — один адрес. Режим и бронь уточняйте по телефону.</p>
+        </header>
+        <div class="locations__grid locations__grid--single">
+          <article class="location-card reveal glass-panel location-card--featured">
+            <div class="location-card__accent"></div>
+            <h3>ул. Буйнакского, 8</h3>
+            <p class="location-card__meta">Республика Дагестан, Махачкала</p>
+            <p class="location-card__hint">Кофейня и ресторан в одном формате: завтраки, обеды и ужины.</p>
+            <a href="tel:+79882931213" class="location-card__phone">+7 (988) 293-12-13</a>
+            <a class="location-card__map" href="https://yandex.ru/maps/?text=CHED%20Махачкала%20Буйнакского%208" target="_blank" rel="noopener noreferrer">Открыть в Яндекс.Картах →</a>
+          </article>
+        </div>
+        <p class="hours reveal"><strong>Режим работы:</strong> в справочниках чаще всего указывают ежедневно <strong>08:00 — 01:00</strong>; в отдельных каталогах встречаются варианты вроде 09:00–23:00 — перед визитом лучше позвонить.</p>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Голос гостей</h2>
+          <p class="section__lead">Отзывы с карт и агрегаторов; мы не редактируем смысл, но напоминаем: впечатления субъективны.</p>
+        </header>
+        <div class="reviews__grid">
+          <blockquote class="review reveal glass-panel">
+            <p>«Отличное спокойное место для встреч с близкими и друзьями. Вкусное разнообразное меню. Завтраки восхитительные.»</p>
+            <cite>— Яндекс</cite>
+          </blockquote>
+          <blockquote class="review reveal glass-panel">
+            <p>«Невероятное место: кухня, обслуживание, подача, посуда, интерьер — всё на высоте.»</p>
+            <cite>— Restaurant Guru</cite>
+          </blockquote>
+          <blockquote class="review reveal glass-panel">
+            <p>«Всегда можно заказать итальянские и японские блюда: креветки, пасту, курицу. Стоит попробовать штрудель и блины; из напитков — американо, марокканский чай, лимонад.»</p>
+            <cite>— обобщённое описание с Restaurant Guru</cite>
+          </blockquote>
+          <blockquote class="review review--muted reveal glass-panel">
+            <p>В пиковые часы встречаются комментарии о времени ожидания — бронь и заказ заранее снижают стресс.</p>
+            <cite>Совет сайта</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Частые вопросы</h2>
+          <p class="section__lead">Кратко о том, что обычно спрашивают перед первым визитом.</p>
+        </header>
+        <div class="faq__list">
+          <details class="faq__item reveal glass-panel" open>
+            <summary>Нужна ли бронь?</summary>
+            <p>В будни часто можно зайти без записи; в пятницу, субботу и в праздники лучше позвонить и забронировать стол — особенно компании от 4 человек.</p>
+          </details>
+          <details class="faq__item reveal glass-panel">
+            <summary>Есть ли доставка?</summary>
+            <p>В карточках заведения указывают доставку и навынос. Зону, минимальную сумму и способ заказа уточняйте по телефону ресторана.</p>
+          </details>
+          <details class="faq__item reveal glass-panel">
+            <summary>Можно ли с детьми?</summary>
+            <p>Формат кафе-ресторана обычно дружелюбен к семьям; детские порции и высокие стулья — уточняйте при брони.</p>
+          </details>
+          <details class="faq__item reveal glass-panel">
+            <summary>Есть ли парковка?</summary>
+            <p>Уличная парковка рядом с ул. Буйнакского — посмотрите актуальные зоны на Яндекс.Картах.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact__grid">
+        <div class="reveal">
+          <h2 class="section__title">Связь</h2>
+          <p class="section__lead">Самый надёжный канал — звонок. Соцсети и мессенджеры в открытых данных могут меняться; актуальные ссылки попросите у администратора.</p>
+          <div class="contact__phones">
+            <a href="tel:+79882931213">+7 (988) 293-12-13</a>
+          </div>
+          <p class="contact__note">
+            Этот сайт создан как демонстрационный визитный листок: тексты и цены собраны из открытых источников и могут не совпадать с текущим меню ресторана. Для юридически значимых запросов обращайтесь напрямую в CHED.
+          </p>
+        </div>
+        <div class="contact__card reveal glass-panel">
+          <h3>CHED</h3>
+          <p>Махачкала · у Каспия</p>
+          <p class="contact__tagline">Европа и Азия на одной карте вкуса — с тёплым дагестанским приёмом.</p>
+          <a href="menu.html" class="btn btn--light contact__card-btn">Меню</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--sea">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo__mark footer__logo">CHED</a>
+      <p>© 2026 · Информационная страница · <a href="menu.html">Полное меню</a></p>
+      <p class="footer__credit">Видео на главной: <a href="https://commons.wikimedia.org/wiki/File:Ocean_waves_at_L%C3%A6kjavik_beach,_Iceland.webm" target="_blank" rel="noopener noreferrer">океан, пляж Лёйкьявик (Исландия)</a>, Wikimedia Commons · CC BY 3.0</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

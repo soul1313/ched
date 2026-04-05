@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Меню ресторана CHED, Махачкала: завтраки, салаты, паста, суши, десерты и напитки с фото." />
+  <title>Меню — CHED · Махачкала</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Italiana&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-menu theme-ocean theme-divine">
+  <div class="divine-mandala" aria-hidden="true"></div>
+  <div class="divine-veil" aria-hidden="true"></div>
+  <div class="caspian-world" aria-hidden="true">
+    <div class="caspian-world__photo"></div>
+    <div class="caspian-world__tint"></div>
+    <div class="caspian-world__shimmer"></div>
+  </div>
+  <div class="grain grain--sea" aria-hidden="true"></div>
+  <div class="aurora aurora--sea aurora--deep" aria-hidden="true"></div>
+  <div class="ocean-stack" aria-hidden="true">
+    <div class="ocean-stack__bloom"></div>
+    <div class="ocean-stack__mesh"></div>
+    <div class="ocean-stack__sparkles"></div>
+    <div class="ocean-stack__kelp-light"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">CHED</span>
+        <span class="logo__sub">у моря · Махачкала</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html#about">О нас</a>
+        <a href="index.html#story">История</a>
+        <a href="menu.html" class="nav--active" aria-current="page">Меню</a>
+        <a href="index.html#locations">Как добраться</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#contact" class="nav__cta">Забронировать</a>
+      </nav>
+      <button type="button" class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="menu-page">
+    <section class="menu-hero menu-hero--sea menu-hero--fx menu-hero--divine reveal">
+      <div class="hero__celestial hero__celestial--compact" aria-hidden="true">
+        <div class="hero__pillar-light"></div>
+        <div class="hero__corona"></div>
+      </div>
+      <div class="menu-hero__fx-bg" aria-hidden="true"></div>
+      <div class="menu-hero__caustics menu-hero__caustics--page" aria-hidden="true"></div>
+      <div class="menu-hero__waves" aria-hidden="true"></div>
+      <div class="menu-hero__particles" id="menuHeroParticles" aria-hidden="true"></div>
+      <div class="container menu-hero__inner">
+        <p class="menu-hero__eyebrow">Карта вкусов · ознакомительная подборка</p>
+        <h1 class="menu-hero__title">Меню CHED</h1>
+        <p class="menu-hero__lead">
+          Разделы и цены ориентировочные: состав блюд на фото иллюстрирует <strong>типичную подачу</strong> (стоковые фото). Фактическое меню, вес порций и стоимость в ресторане <strong>могут отличаться</strong> — уточняйте у официанта или по телефону <a href="tel:+79882931213">+7 (988) 293-12-13</a>.
+        </p>
+        <div class="menu-hero__chips">
+          <span>ул. Буйнакского, 8</span>
+          <span>Средний чек в справочниках часто от ~600 ₽</span>
+        </div>
+        <a href="tel:+79882931213" class="btn btn--primary btn--glow menu-hero__btn">Заказ и бронь</a>
+      </div>
+    </section>
+
+    <div class="menu-sticky-wrap">
+      <nav class="menu-toc menu-toc--sea container reveal" aria-label="Разделы меню">
+        <a href="#zavtraki">Завтраки</a>
+        <a href="#salaty">Салаты</a>
+        <a href="#supy">Супы</a>
+        <a href="#goryachee">Горячее</a>
+        <a href="#pasta">Паста</a>
+        <a href="#pitstsa">Пицца</a>
+        <a href="#yaponiya">Суши</a>
+        <a href="#aziya">Wok</a>
+        <a href="#fast">Бургеры</a>
+        <a href="#deserty">Десерты</a>
+        <a href="#napitki">Напитки</a>
+      </nav>
+    </div>
+
+    <div class="container menu-body">
+      <!-- Завтраки -->
+      <section id="zavtraki" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Завтраки и бранчи</h2>
+          <p class="menu-category__note">В отзывах CHED часто отмечают именно завтраки.</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Английский завтрак</h3><p class="menu-dish__text">Яйца, бекон, фасоль в томате, тосты, гриль-помидоры.</p><span class="menu-dish__price">от 450 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Скандинавский завтрак</h3><p class="menu-dish__text">Лосось слабосолёный, яйцо пашот, ржаной хлеб, сливочный сыр.</p><span class="menu-dish__price">от 420 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Омлет с овощами и сыром</h3><p class="menu-dish__text">Три яйца, перец, томаты, моцарелла.</p><span class="menu-dish__price">от 320 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1586511353713-2b802b00b0e0?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Сырники со сметаной</h3><p class="menu-dish__text">Ягодный соус, домашняя подача.</p><span class="menu-dish__price">от 290 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1598866594230-a7c12756260f?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Блины классические</h3><p class="menu-dish__text">С маслом, сметаной или вареньем — по выбору в зале.</p><span class="menu-dish__price">от 240 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Бельгийские вафли</h3><p class="menu-dish__text">Взбитые сливки, шоколад или ягоды.</p><span class="menu-dish__price">от 310 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1517673409367-2f120a041eec?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Овсяная каша на молоке</h3><p class="menu-dish__text">Мёд, орехи, сезонные фрукты.</p><span class="menu-dish__price">от 220 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1555507026-ab7f4038808a?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Круассан с ветчиной и сыром</h3><p class="menu-dish__text">Запекается в зале, подаётся тёплым.</p><span class="menu-dish__price">от 280 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Салаты -->
+      <section id="salaty" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Салаты и закуски</h2>
+          <p class="menu-category__note">«Белая дача» и «Барселона» встречаются в подборках меню CHED в открытых источниках.</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Салат «Белая дача»</h3><p class="menu-dish__text">Популярная позиция в отзывах о заведении.</p><span class="menu-dish__price">от 380 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Салат «Барселона»</h3><p class="menu-dish__text">Свежие овощи, белок, фирменная заправка.</p><span class="menu-dish__price">от 390 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Цезарь с курицей</h3><p class="menu-dish__text">Романо, пармезан, соус цезарь, гренки.</p><span class="menu-dish__price">от 410 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1551248429-40975aa4de74?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Цезарь с креветками</h3><p class="menu-dish__text">Тигровые креветки на гриле.</p><span class="menu-dish__price">от 480 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Греческий салат</h3><p class="menu-dish__text">Фета, оливки, огурцы, томаты.</p><span class="menu-dish__price">от 340 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1606755962773-324f5a55747c?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Салат с ростбифом</h3><p class="menu-dish__text">Руккола, тонкие ломтики говядины, бальзамик.</p><span class="menu-dish__price">от 520 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1608897016459-b3342d1b552e?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Капрезе</h3><p class="menu-dish__text">Моцарелла, томаты, песто, базилик.</p><span class="menu-dish__price">от 360 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1544943910-33f1d8feab86?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Тартар из лосося</h3><p class="menu-dish__text">Авокадо, красный лук, лайм, тосты.</p><span class="menu-dish__price">от 540 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Супы: том-ям только в разделе Wok — дубль убран -->
+      <section id="supy" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Супы</h2>
+          <p class="menu-category__note">Острый том-ям с креветками вынесен в раздел <a href="#aziya">Wok и Азия</a>, чтобы не дублировать позицию.</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Харчо</h3><p class="menu-dish__text">Часто упоминают гости среди любимых блюд.</p><span class="menu-dish__price">от 320 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1604908177525-1003445d994e?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Борщ с говядиной</h3><p class="menu-dish__text">Со сметаной, пампушки по наличию.</p><span class="menu-dish__price">от 290 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1476718406336-bb5a969087ee?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Крем-суп из шампиньонов</h3><p class="menu-dish__text">Трюфельное масло, гренки.</p><span class="menu-dish__price">от 280 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1626202378261-5941c36c6b0d?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Солянка мясная</h3><p class="menu-dish__text">Колбасы, оливки, лимон.</p><span class="menu-dish__price">от 340 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1572441713137-82ef06dd81c4?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Куриный бульон с лапшой</h3><p class="menu-dish__text">Лёгкий суп на каждый день.</p><span class="menu-dish__price">от 250 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Горячее -->
+      <section id="goryachee" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Горячее и гриль</h2>
+          <p class="menu-category__note">Стейки, рыба на углях, курица — в духе европейской карты.</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Стриплойн на гриле</h3><p class="menu-dish__text">Картофель по-деревенски, соус на выбор.</p><span class="menu-dish__price">от 890 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Филе лосося на углях</h3><p class="menu-dish__text">Спаржа, лимонный бутер.</p><span class="menu-dish__price">от 620 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1598515214211-15d8bb21271b?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Куриная грудка с песто</h3><p class="menu-dish__text">Запечённые овощи, киноа.</p><span class="menu-dish__price">от 420 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Утиная ножка конфи</h3><p class="menu-dish__text">Краснокочанная капуста, яблочный соус.</p><span class="menu-dish__price">от 680 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1565680018434-b13b55e21b6d?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Креветки в чесночном масле</h3><p class="menu-dish__text">Чиабатта, лимон.</p><span class="menu-dish__price">от 550 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Бефстроганов</h3><p class="menu-dish__text">Говяжья вырезка, пюре или гречка.</p><span class="menu-dish__price">от 480 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1596797038530-2c1072298b09?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Плов с бараниной</h3><p class="menu-dish__text">Подача в чугунке, ачичук.</p><span class="menu-dish__price">от 450 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Паста: карбонара паста -->
+      <section id="pasta" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Паста и ризотто</h2>
+          <p class="menu-category__note">Паста «Карбонара» и пицца «Карбонара» — разные блюда (см. раздел пиццы).</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Паста карбонара</h3><p class="menu-dish__text">Гуанчиале, желток, пекорино.</p><span class="menu-dish__price">от 390 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1622973536968-3ead9e65b7c8?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Болоньезе</h3><p class="menu-dish__text">Томлёный соус, тальятелле.</p><span class="menu-dish__price">от 380 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1563371353-7356421f5875?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Паста с морепродуктами</h3><p class="menu-dish__text">Кальмар, мидии, креветки, белое вино.</p><span class="menu-dish__price">от 520 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1574894700157-85b5e92c56ca?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Лазанья мясная</h3><p class="menu-dish__text">Бешамель, моцарелла, пармезан.</p><span class="menu-dish__price">от 410 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1600803907297-d6330399e840?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Пенне арабиата</h3><p class="menu-dish__text">Острый томат, чеснок.</p><span class="menu-dish__price">от 320 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1476124369491-e7a899c6e353?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Ризотто с белыми грибами</h3><p class="menu-dish__text">Пармезан, трюфельное масло.</p><span class="menu-dish__price">от 440 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Пицца: карбонара отдельно названа -->
+      <section id="pitstsa" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Пицца</h2>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Маргарита</h3><p class="menu-dish__text">Томаты, моцарелла, базилик.</p><span class="menu-dish__price">от 420 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Пепперони</h3><p class="menu-dish__text">Острая колбаса, моцарелла.</p><span class="menu-dish__price">от 480 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1513104890138-7fe7494f9158?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Четыре сыра</h3><p class="menu-dish__text">Моцарелла, горгонзола, пармезан, чеддер.</p><span class="menu-dish__price">от 510 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1604068549290-dea0e4c6d5be?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Пицца «Карбонара»</h3><p class="menu-dish__text">Бекон, сливочный соус, яйцо — не паста.</p><span class="menu-dish__price">от 490 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Диабола</h3><p class="menu-dish__text">Салями, перец чили.</p><span class="menu-dish__price">от 470 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">С морепродуктами</h3><p class="menu-dish__text">Креветки, кальмар, мидии.</p><span class="menu-dish__price">от 580 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Суши -->
+      <section id="yaponiya" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Суши, роллы, сашими</h2>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Филадельфия</h3><p class="menu-dish__text">Лосось, сыр, огурец.</p><span class="menu-dish__price">от 420 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1611143669185-af23c891981d?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Калифорния с крабом</h3><p class="menu-dish__text">Тобико, авокадо.</p><span class="menu-dish__price">от 390 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Запечённый ролл «CHED»</h3><p class="menu-dish__text">Фирменный соус; начинка — по карте зала.</p><span class="menu-dish__price">от 450 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1617196034796-73dfa7b0fd25?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Сет «Семейный»</h3><p class="menu-dish__text">Ассорти, 32–40 шт. — уточняйте состав.</p><span class="menu-dish__price">от 1 890 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1579871494447-7cee965193d8?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Сашими лосось</h3><p class="menu-dish__text">150 г, васаби, соевый соус.</p><span class="menu-dish__price">от 480 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1580955170811-aeacfd2a4a6a?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Темпура с креветкой</h3><p class="menu-dish__text">Соус унаги.</p><span class="menu-dish__price">от 410 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-153425695859-lf6a4d820e50?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Гункан с угрём</h3><p class="menu-dish__text">2 шт., кунжут.</p><span class="menu-dish__price">от 220 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Wok: единственный том-ям -->
+      <section id="aziya" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Wok, рис и Азия</h2>
+          <p class="menu-category__note">Тайский суп том-ям — только здесь (в блоке супов дубль снят).</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1617093727343-3744b1a5e5c0?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Удон с курицей</h3><p class="menu-dish__text">Овощи, соево-имбирный соус.</p><span class="menu-dish__price">от 360 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1603133872365-57f9b5b2d82c?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Жареный рис с креветками</h3><p class="menu-dish__text">Яйцо, лук, кунжут.</p><span class="menu-dish__price">от 410 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1559314809-dec4b8639bc5?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Пад-тай с курицей</h3><p class="menu-dish__text">Арахис, ростки, лайм.</p><span class="menu-dish__price">от 390 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Том-ям с креветками</h3><p class="menu-dish__text">Кокосовый бульон, грибы, лемонграсс.</p><span class="menu-dish__price">от 470 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Бургеры -->
+      <section id="fast" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Бургеры, сэндвичи, хачапури</h2>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1553979459-0904f93a1f12?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Бургер CHED</h3><p class="menu-dish__text">Двойная котлета, чеддер, бекон.</p><span class="menu-dish__price">от 450 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Чикен-бургер острый</h3><p class="menu-dish__text">Хрустящее филе, коул-слоу.</p><span class="menu-dish__price">от 380 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Клаб-сэндвич</h3><p class="menu-dish__text">Курица, бекон, яйцо, тосты.</p><span class="menu-dish__price">от 360 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Хачапури по-аджарски</h3><p class="menu-dish__text">Яйцо, масло, сыр.</p><span class="menu-dish__price">от 420 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1619895092538-1283418ad114?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Хачапури по-мегрельски</h3><p class="menu-dish__text">Много сыра, золотистая корочка.</p><span class="menu-dish__price">от 390 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Десерты -->
+      <section id="deserty" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Десерты</h2>
+          <p class="menu-category__note">Штрудель и блины — в описаниях CHED на агрегаторах.</p>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1509440159596-024acc868188?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Штрудель яблочный</h3><p class="menu-dish__text">Мороженое, карамель.</p><span class="menu-dish__price">от 280 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Тирамису</h3><p class="menu-dish__text">Маскарпоне, эспрессо, какао.</p><span class="menu-dish__price">от 320 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1533134242443-e8d2fce09037?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Чизкейк Нью-Йорк</h3><p class="menu-dish__text">Ягодный кули.</p><span class="menu-dish__price">от 310 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291778?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Панна-котта с манго</h3><p class="menu-dish__text">Кокосовая стружка.</p><span class="menu-dish__price">от 290 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1560008581-09826d6f6931?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Мороженое (3 шарика)</h3><p class="menu-dish__text">Ваниль, шоколад, ягоды.</p><span class="menu-dish__price">от 240 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1626263365988-7049703184cf?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Блинный торт</h3><p class="menu-dish__text">Крем-чиз, карамель.</p><span class="menu-dish__price">от 340 ₽</span></div></article>
+        </div>
+      </section>
+
+      <!-- Напитки -->
+      <section id="napitki" class="menu-category reveal">
+        <header class="menu-category__header">
+          <h2 class="menu-category__title"><span class="menu-category__wave" aria-hidden="true"></span> Кофе, чай, напитки</h2>
+        </header>
+        <div class="menu-grid">
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Эспрессо / Допио</h3><p class="menu-dish__text">Обжарка на выбор бара.</p><span class="menu-dish__price">от 150 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Американо</h3><p class="menu-dish__text">Часто хвалят в отзывах.</p><span class="menu-dish__price">от 170 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1572442388792-f8dd254d0bee?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Капучино / Латте</h3><p class="menu-dish__text">Альтернативное молоко — уточняйте.</p><span class="menu-dish__price">от 200 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu
+            -dish__visual"><img src="https://images.unsplash.com/photo-1461023058941-07fdadfa55fb?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Раф</h3><p class="menu-dish__text">Ваниль или карамель, сливки, эспрессо.</p><span class="menu-dish__price">от 230 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1556679343-c7306c1975bc?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Марокканский чай</h3><p class="menu-dish__text">Мята, специи.</p><span class="menu-dish__price">от 220 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1523677013510-d4bbd1de73ef?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Домашний лимонад</h3><p class="menu-dish__text">Цитрус или ягоды, 0,4 л.</p><span class="menu-dish__price">от 190 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1600271885362-163a2e2bb583?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Свежевыжатый сок</h3><p class="menu-dish__text">Апельсин, грейпфрут или микс.</p><span class="menu-dish__price">от 250 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1515825838458-782f6852ba0a?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Матча-латте</h3><p class="menu-dish__text">Растительное молоко по запросу.</p><span class="menu-dish__price">от 260 ₽</span></div></article>
+          <article class="menu-dish"><div class="menu-dish__visual"><img src="https://images.unsplash.com/photo-1542990253-0d0f39bc560e?w=480&q=80" alt="" width="480" height="300" loading="lazy" /></div><div class="menu-dish__info"><h3 class="menu-dish__title">Какао с зефиром</h3><p class="menu-dish__text">Тёплый напиток.</p><span class="menu-dish__price">от 210 ₽</span></div></article>
+        </div>
+      </section>
+
+      <section class="menu-footer-cta reveal menu-footer-cta--sea glass-panel">
+        <h2>Перед визитом</h2>
+        <p>Акции, бизнес-ланчи и состав сетов могут меняться. Доставку и зону покрытия уточняйте по телефону ресторана на <strong>ул. Буйнакского, 8</strong>.</p>
+        <div class="menu-footer-cta__row">
+          <a href="index.html" class="btn btn--ghost">На главную</a>
+          <a href="tel:+79882931213" class="btn btn--primary btn--glow">+7 (988) 293-12-13</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer footer--sea">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo__mark" style="text-decoration: none;">CHED</a>
+      <p>© 2026 · Меню и фото носят ознакомительный характер · <a href="index.html">На главную</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
